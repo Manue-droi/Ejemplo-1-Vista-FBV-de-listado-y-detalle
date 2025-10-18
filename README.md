@@ -1,1 +1,0 @@
-# Ejemplo-1-Vista-FBV-de-listado-y-detalle

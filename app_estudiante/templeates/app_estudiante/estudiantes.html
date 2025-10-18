@@ -1,0 +1,15 @@
+<h1>Lista de estudiantes</h1>
+<ul>
+  {% for estudiante in estudiantes %}
+    <li>{{ estudiante.nombre }} ({{ estudiante.edad }} años)</li>
+  {% empty %}
+    <li>No hay estudiantes registrados</li>
+  {% endfor %}
+</ul>
+
+<form method="post">
+  {% csrf_token %}
+  <input type="text" name="nombre" placeholder="Nombre">
+  <input type="number" name="edad" placeholder="Edad">
+  <button type="submit">Agregar</button>
+</form>
